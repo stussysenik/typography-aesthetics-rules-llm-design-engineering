@@ -1,0 +1,1 @@
+note: elements acting in relationship between each other

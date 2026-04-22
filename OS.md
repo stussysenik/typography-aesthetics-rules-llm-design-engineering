@@ -1,0 +1,1 @@
+note: a website should feel like a dedicated OS

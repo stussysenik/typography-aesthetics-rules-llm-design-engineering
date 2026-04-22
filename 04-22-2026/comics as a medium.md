@@ -1,0 +1,3 @@
+- the story
+- drawing
+- the form/medium

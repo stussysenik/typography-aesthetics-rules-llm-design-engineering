@@ -1,0 +1,1 @@
+quote: "Pioneering the future of visual computing, real-time rendering, and digital artistry."

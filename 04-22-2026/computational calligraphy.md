@@ -1,0 +1,1 @@
+Quote: "Computational Calligraphy treats the pen-stroke as a mathematical function of Pressure, Velocity, and Time."

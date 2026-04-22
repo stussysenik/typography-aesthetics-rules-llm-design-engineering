@@ -1,0 +1,1 @@
+note: let LLM define the UI constraint, the physical or like yeah!
